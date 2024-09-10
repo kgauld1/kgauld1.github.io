@@ -5,7 +5,9 @@
 .imgbox {
     display: grid;
     height: 100%;
+    width:100;
 }
 .center-fit {
     object-fit: cover;
+    height:100;
 }
