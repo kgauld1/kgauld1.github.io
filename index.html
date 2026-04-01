@@ -1,15 +1,450 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width">
-    <title>Hello!</title>
-    <link href="style.css" rel="stylesheet" type="text/css" />
-  </head>
-  <body>
-    <script src="script.js"></script>
-    <div class="imgbox">
-      <img class="center-fit" src='tycho.tif'>
-  </div>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kevin Gauld</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Nav -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <span class="nav-name">Kevin Gauld</span>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#teaching">Teaching</a></li>
+        <li><a href="#awards">Awards</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <img class="hero-bg" src="tycho.tif" alt="Tycho Crater">
+    <div class="hero-content">
+      <h1>Kevin D. Gauld</h1>
+      <p class="hero-title">PhD Student &mdash; MIT Aeronautics &amp; Astronautics</p>
+      <p class="hero-sub">Hyperspectral remote sensing &middot; Satellite image processing &middot; Planetary science</p>
+      <div class="hero-links">
+        <a href="mailto:kgauld@mit.edu">kgauld@mit.edu</a>
+        <a href="https://linkedin.com/in/kgauld1" target="_blank">LinkedIn</a>
+        <a href="https://github.com/kgauld1" target="_blank">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- About -->
+    <section id="about">
+      <div class="container">
+        <h2>About</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I am a PhD student in Aeronautics and Astronautics at MIT, advised by
+              <a href="https://varon.mit.edu/" target="_blank">Prof. Daniel Varon</a>. My research focuses on
+              using hyperspectral satellite imagery to monitor and quantify greenhouse gas plume emissions. 
+              Currently, I'm developing high-resolution NO<sub>x</sub> plume retrievals for global quantification
+              of power plant emissions using Earth-observing satellites.
+            </p>
+            <p>
+              I received my M.S. and B.S. in Electrical Engineering from Caltech. During my B.S., I focused on
+              autonomous robotics with a minor in Astrophysics. During my M.S., my coursework focused on biodevices while
+              conducting research on the Lunar Traiblazer SmallSat mission under 
+              <a href="https://ehlmann.caltech.edu/" target="_blank">Prof. Bethany Ehlmann</a>. Throughout my time at
+              Caltech, I was involved in teaching and mentoring students in 15 courses spanning robotics, systems engineering, and 
+              applied math, and computational neuroscience.
+            </p>
+            <p>
+              I am broadly interested in computational imaging, satellite remote sensing,
+              and the intersection of machine learning and Earth/planetary observation.
+            </p>
+          </div>
+          <div class="about-info">
+            <div class="info-block">
+              <h3>Education</h3>
+              <ul class="edu-list">
+                <li>
+                  <strong>PhD, Aeronautics &amp; Astronautics</strong><br>
+                  Massachusetts Institute of Technology<br>
+                  <span class="date">Sept. 2025 &ndash; Expected June 2029</span>
+                </li>
+                <li>
+                  <strong>M.S., Electrical Engineering</strong><br>
+                  California Institute of Technology &middot; GPA 4.1<br>
+                  <span class="date">June 2025</span>
+                </li>
+                <li>
+                  <strong>B.S., Electrical Engineering</strong> (minor: Astrophysics)<br>
+                  California Institute of Technology &middot; GPA 3.7<br>
+                  <span class="date">June 2024</span>
+                </li>
+              </ul>
+            </div>
+            <div class="info-block">
+              <h3>Research Interests</h3>
+              <ul class="tag-list">
+                <li>Hyperspectral Imaging</li>
+                <li>Greenhouse Gas Monitoring</li>
+                <li>Satellite Remote Sensing</li>
+                <li>Image Registration</li>
+                <li>Computational Imaging</li>
+                <li>Planetary Science</li>
+                <li>Robotic Autonomy</li>
+                <li>Biomedical Devices</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research -->
+    <section id="research" class="alt-bg">
+      <div class="container">
+        <h2>Research</h2>
+        <div class="project-grid">
+
+          <div class="project-card">
+            <div class="project-tag">Current &mdash; MIT</div>
+            <h3>NOx Plume Imaging from Hyperspectral Satellites</h3>
+            <p class="project-org">MIT Aeronautics &amp; Astronautics &middot; Advisor: Prof. Daniel Varon</p>
+            <p>
+              Developing high-resolution NO<sub>x</sub> plume imaging methods to quantify
+              power plant emissions using observation data from hyperspectral Earth-monitoring
+              satellites. Bridging remote sensing signal processing with atmospheric science
+              to enable fine-scale emissions monitoring.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <div class="project-tag">2023 &ndash; 2025 &middot; Caltech</div>
+            <h3>Lunar Trailblazer Image Co-Registration</h3>
+            <p class="project-org">Caltech &middot; Advisor: Prof. Bethany Ehlmann</p>
+            <p>
+              Developed algorithms to co-register thermal and reflectance images from the
+              Lunar Trailblazer satellite, pinpointing instrument footprints on the lunar
+              surface. The software reduces positional uncertainty by over three orders of
+              magnitude, enabling high-fidelity lunar surface mapping. A paper on the
+              co-registration pipeline (IMPPAIL) is published in <em>Earth and Space Science</em> (2026),
+              alongside open-source code on Zenodo and supporting data on CaltechDATA.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <div class="project-tag">2025 &middot; Caltech</div>
+            <h3>Bio-sensing Prosthetic Hand Development</h3>
+            <p class="project-org">Caltech &middot; Advisor: Prof. Changhuei Yang</p>
+            <p>
+              Designed and fabricated a custom prosthetic hand capable of being controlled via EMG (muscle)
+              or EEG (brain) signals. The hand features 7 degrees of freedom, with custom electronics enabling
+              precise motor control given noisy biosignals. The project involved mechanical design, embedded systems 
+              development, and the implementation of machine learning signal decoding algorithms. Work was completed in
+              a team of three students for Caltech's Medical Engineering capstone course and was presented at OpenSauce 2025.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <div class="project-tag">2022 &ndash; 2025 &middot; Caltech</div>
+            <h3>CRATER &mdash; Caltech Rover Autonomy</h3>
+            <p class="project-org">Caltech &middot; University Rover Challenge &amp; Canadian International Rover Competition</p>
+            <p>
+              Co-founded and led the software and science teams for Caltech&rsquo;s competition rover
+              team, engaging over 50 students. Software projects included image segmentation,
+              terrain elevation map generation, closed-loop driving controls, and robotic arm
+              control. The science team worked on identifying biosignatures in rock samples via
+              computational imaging and biological testing. Secured over $35,000 in funding to
+              compete in the Canadian International Rover Competition twice.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <div class="project-tag">2023 &ndash; 2024 &middot; Caltech</div>
+            <h3>PILLARS &mdash; NASA BIG Idea Challenge</h3>
+            <p class="project-org">Caltech &middot; NASA Artemis Program</p>
+            <p>
+              One of six national finalists awarded $150,000 by NASA to develop plume-deployed
+              inflatable shielding for lunar launches and landings (regolith mitigation for the
+              Artemis program). Managed all funding and logistics for a student lab space
+              supporting over 50 participants. Work presented at the BIG Idea Forum, LSIC Fall
+              Meeting, and AIAA ASCEND.
+            </p>
+          </div>
+
+          <!-- <div class="project-card">
+            <div class="project-tag">2024 &ndash; Present &middot; Caltech / JPL</div>
+            <h3>STABLE &mdash; Cosmic Web Imager</h3>
+            <p class="project-org">Caltech &middot; Advisors: Dr. Laura Jones-Wilson (JPL), Dr. Christopher Martin</p>
+            <p>
+              Proposing a high-altitude balloon mission to image the cosmic web from near-space
+              altitudes above Antarctica. Acting as mechanical and education lead, identifying
+              student collaboration opportunities. The project is in consideration for Phase II
+              funding from the Brinson Exploration Hub (~$10M estimated award).
+            </p>
+          </div> -->
+
+          <div class="project-card">
+            <div class="project-tag">2023 &ndash; 2024 &middot; Caltech ARC Lab</div>
+            <h3>Quadrupedal Motion Planning</h3>
+            <p class="project-org">Caltech Autonomous Robotics &amp; Control Lab &middot; Advisor: Dr. Soon-Jo Chung</p>
+            <p>
+              Designed motion planning algorithms for a quadrupedal robotic system as senior
+              thesis research. Focused on real-time trajectory generation and control under
+              terrain uncertainty.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <div class="project-tag">2021 &middot; NASA JPL</div>
+            <h3>Mars 2020 Perseverance Rover Image Annotation</h3>
+            <p class="project-org">NASA Jet Propulsion Laboratory &middot; Software Development &amp; Research Intern</p>
+            <p>
+              Developed annotation software for Perseverance rover imagery alongside a machine
+              learning model to automate geological feature classification and identification,
+              supporting the science team&rsquo;s analysis of the Martian surface.
+            </p>
+          </div>
+
+          <div class="project-card">
+            <div class="project-tag">2023 &ndash; 2024 &middot; VJ Technologies</div>
+            <h3>CT Reconstruction Artifact Correction</h3>
+            <p class="project-org">VJ Technologies &middot; R&amp;D Intern</p>
+            <p>
+              Corrected attenuation artifacts and density anomalies in CT reconstructions of
+              large industrial objects. Developed an algorithm using the Fraunhofer CT engine
+              for reconstructing time-domain (4D) CT scans as videos.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Publications -->
+    <section id="publications">
+      <div class="container">
+        <h2>Publications</h2>
+        <ol class="pub-list">
+          <li>
+            <p class="pub-authors">
+              <strong>K.D. Gauld</strong>, J.L. Dickson, T.J. Warren, J. Yang, N.E. Bowles, B.L. Ehlmann
+            </p>
+            <p class="pub-title">
+              &ldquo;Post-Acquisition Image-Based Localization for High Resolution Thermal and
+              Visible/Shortwave Infrared Images with Application to the Lunar Trailblazer Mission&rdquo;
+            </p>
+            <p class="pub-venue">
+              <em>Earth and Space Science</em>, 13, e2025EA004594, 2026 &middot;
+              <a href="https://doi.org/10.1029/2025EA004594" target="_blank">doi:&nbsp;10.1029/2025EA004594</a>
+              <span class="pub-note">Accepted; DOI not yet active</span>
+            </p>
+          </li>
+          <li>
+            <p class="pub-authors">
+              B.L. Ehlmann, R.L. Klima, et al., <strong>K.D. Gauld</strong>, et al.
+            </p>
+            <p class="pub-title">
+              &ldquo;The Lunar Trailblazer Mission: Science Motivation and Implementation of a
+              Pioneering Small Satellite for Lunar Water and Lunar Geology in the NASA SIMPLEx Program&rdquo;
+            </p>
+            <p class="pub-venue">
+              <em>Journal of Geophysical Research: Planets</em>, 2025 &middot;
+              <a href="https://doi.org/10.1029/2025JE009300" target="_blank">doi:&nbsp;10.1029/2025JE009300</a>
+              <span class="pub-note">Accepted; DOI not yet active</span>
+            </p>
+          </li>
+          <li>
+            <p class="pub-authors">
+              <strong>K.D. Gauld</strong>, J.L. Dickson, T.J. Warren, J. Yang, N.E. Bowles, B.L. Ehlmann
+            </p>
+            <p class="pub-title">
+              &ldquo;Image Localization: Code for the Iterative Matching Pipeline for Post-Acquisition
+              Image Localization (IMPPAIL)&rdquo;
+            </p>
+            <p class="pub-venue">
+              LTB-Code/Image-Localization, GitHub / Zenodo, 2026 &middot;
+              <a href="https://doi.org/10.5281/zenodo.18636928" target="_blank">doi:&nbsp;10.5281/zenodo.18636928</a>
+            </p>
+          </li>
+          <li>
+            <p class="pub-authors">
+              <strong>K.D. Gauld</strong>, J.L. Dickson, T.J. Warren, J. Yang, N.E. Bowles, B.L. Ehlmann
+            </p>
+            <p class="pub-title">
+              &ldquo;Supporting Data for Post-Acquisition Image-Based Localization with Application
+              to the Lunar Trailblazer Mission&rdquo;
+            </p>
+            <p class="pub-venue">
+              CaltechDATA, 2026 &middot;
+              <a href="https://doi.org/10.22002/ad4b0-9cp74" target="_blank">doi:&nbsp;10.22002/ad4b0-9cp74</a>
+            </p>
+          </li>
+          <li>
+            <p class="pub-authors">
+              L. Coffin, A. Torres, S. Wallen, P. Calub, <strong>K.D. Gauld</strong>, &hellip;
+            </p>
+            <p class="pub-title">
+              &ldquo;PILLARS: Plume-Deployed Inflatable for Launch and Landing Technologies&rdquo;
+            </p>
+            <p class="pub-venue">
+              AIAA SciTech Forum, AIAA Paper 2025-4126, 2025 &middot;
+              <a href="https://doi.org/10.2514/6.2025-4126" target="_blank">doi:&nbsp;10.2514/6.2025-4126</a>
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Teaching -->
+    <section id="teaching" class="alt-bg">
+      <div class="container">
+        <h2>Teaching</h2>
+        <p class="section-note">
+          Recipient of the Caltech <strong>ASCIT Teaching Award</strong> (2024), given to two undergraduate TAs annually
+          for exemplary teaching as nominated by students.
+        </p>
+        <div class="teach-grid">
+
+          <div class="teach-card">
+            <div class="teach-role">Instructor</div>
+            <h3>CS 12: Introduction to Prototyping</h3>
+            <span class="teach-term">Winter 2024</span>
+            <p>Designed and taught a course providing 50+ undergraduates with foundational prototyping experience,
+            coordinating with contacts at Caltech, JPL, and industry for design reviews.</p>
+          </div>
+
+          <div class="teach-card">
+            <div class="teach-role">Teaching Assistant</div>
+            <h3>ME/CS/EE 129: Experimental Robotics</h3>
+            <span class="teach-term">Spring 2022, 2023, 2024, 2025</span>
+            <p>Worked with Prof. G&uuml;nter Niemeyer to design this graduate-level robotics course and served as
+            TA all four years it has been offered, supporting over 150 students. Received the ASCIT Teaching Award
+            for this course.</p>
+          </div>
+
+          <div class="teach-card">
+            <div class="teach-role">Teaching Assistant</div>
+            <h3>ME 8: Introduction to Robotics</h3>
+            <span class="teach-term">Fall 2022, 2023, 2024</span>
+            <p>Co-designed a course with Prof. G&uuml;nter Niemeyer for incoming first-year students exploring
+            robotics through mechanical, software, and systems engineering. Over 200 students served since creation.</p>
+          </div>
+
+          <div class="teach-card">
+            <div class="teach-role">Teaching Assistant</div>
+            <h3>ME/CS/EE 133b: Robotics</h3>
+            <span class="teach-term">Winter 2023, 2025</span>
+            <p>Instructed the foundational robotics class, grading sets and quizzes and mentoring final projects
+            for 40+ students.</p>
+          </div>
+
+          <div class="teach-card">
+            <div class="teach-role">Head Teaching Assistant</div>
+            <h3>CNS/Bi/EE/CS/NB 186: Vision: From Computational Theory to Neuronal Mechanisms</h3>
+            <span class="teach-term">Winter 2024</span>
+            <p>Served as the first-ever undergraduate TA for this graduate-level neuroscience course (20 students),
+            writing and grading all assignments and managing logistics.</p>
+          </div>
+
+          <div class="teach-card">
+            <div class="teach-role">Teaching Assistant</div>
+            <h3>ACM 95a/100a: Introductory Methods of Applied Mathematics</h3>
+            <span class="teach-term">Winter 2025</span>
+            <p>Instructional and grading TA for applied mathematics (complex analysis, differential equations);
+            core requirement serving 200 students per year.</p>
+          </div>
+
+          <div class="teach-card">
+            <div class="teach-role">Teaching Assistant</div>
+            <h3>ACM/IDS 104: Applied Linear Algebra</h3>
+            <span class="teach-term">Fall 2024</span>
+            <p>Instructional and grading TA covering proofs, applications, and MATLAB coding for 150+ students.</p>
+          </div>
+
+          <div class="teach-card">
+            <div class="teach-role">Teaching Assistant</div>
+            <h3>CS/EE/ME 75a: Multidisciplinary Systems Engineering</h3>
+            <span class="teach-term">Fall 2023</span>
+            <p>Co-designed a new capstone course in systems engineering in the context of lunar exploration and
+            robotics, supporting 30+ students.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Awards -->
+    <section id="awards">
+      <div class="container">
+        <h2>Honors &amp; Awards</h2>
+        <ul class="award-list">
+          <li>
+            <div class="award-year">2025</div>
+            <div class="award-body">
+              <strong>Caltech New Horizons Award</strong>
+              <p>One of three student recipients recognized for sustained science outreach to several hundred
+              local K&ndash;12 students and for expanding student communication opportunities at Caltech.</p>
+            </div>
+          </li>
+          <li>
+            <div class="award-year">2025</div>
+            <div class="award-body">
+              <strong>Keck Institute for Space Studies (KISS) Affiliate</strong>
+              <p>One of six graduate students at Caltech appointed to the 2025 KISS affiliate cohort.</p>
+            </div>
+          </li>
+          <li>
+            <div class="award-year">2024</div>
+            <div class="award-body">
+              <strong>ASCIT Teaching Award</strong>
+              <p>One of two undergraduates awarded for exemplary teaching in the 2023&ndash;24 academic year,
+              as nominated by students.</p>
+            </div>
+          </li>
+          <li>
+            <div class="award-year">2024</div>
+            <div class="award-body">
+              <strong>NASA BIG Idea Challenge Finalist &mdash; $150,000</strong>
+              <p>Led one of six teams nationwide to receive NASA funding for developing lunar regolith shielding
+              infrastructure for the Artemis program.</p>
+            </div>
+          </li>
+          <li>
+            <div class="award-year">2023</div>
+            <div class="award-body">
+              <strong>Caltech Innovation in Education Fund &mdash; $20,000</strong>
+              <p>Awarded a grant to support instruction in systems engineering at Caltech.</p>
+            </div>
+          </li>
+          <li>
+            <div class="award-year">2023</div>
+            <div class="award-body">
+              <strong>Caltech George W. Housner Fund &mdash; Boardmember</strong>
+              <p>One of two undergraduates on a faculty committee funding undergraduate academic ventures
+              totaling $200,000 per year.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Kevin D. Gauld &middot; MIT Aeronautics &amp; Astronautics &middot;
+        <a href="mailto:kgauld@mit.edu">kgauld@mit.edu</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
 </html>
