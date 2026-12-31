@@ -15,13 +15,27 @@
     const destination = new URL('https://kevingauld.com/');
     destination.pathname = sections.get(location.hash.toLowerCase()) || '/';
     destination.search = location.search;
-    location.replace(destination.href);
+    // Use a different cache key from the old permanent redirect back to GitHub.
+    destination.searchParams.set('via', 'github-pages');
+
+    // Stop if a browser or proxy redirects this tab back here repeatedly.
+    const now = Date.now();
+    let lastRedirect = 0;
+    try {
+      lastRedirect = Number(sessionStorage.getItem('lastRedirect'));
+      sessionStorage.setItem('lastRedirect', String(now));
+    } catch {
+      // The cache-busting URL still works when browser storage is disabled.
+    }
+    if (now - lastRedirect > 5000) {
+      location.replace(destination.href);
+    }
   </script>
   <noscript>
-    <meta http-equiv="refresh" content="0; url=https://kevingauld.com/">
+    <meta http-equiv="refresh" content="0; url=https://kevingauld.com/?via=github-pages">
   </noscript>
 </head>
 <body>
-  <p>My website has moved to <a href="https://kevingauld.com/">kevingauld.com</a>.</p>
+  <p>My website has moved to <a href="https://www.kevingauld.com/">kevingauld.com</a>.</p>
 </body>
 </html>
